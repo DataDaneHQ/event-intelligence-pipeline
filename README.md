@@ -186,6 +186,8 @@ event-intelligence-pipeline/
 └── 06_GN_Outputs/
 ```
 
+Started manually via `start_watcher.bat` — double-click, and the watcher runs until stopped.
+
 Built for a specific machine — Windows, OneDrive-synced, an RTX 3060 Laptop GPU (6GB) — rather than general-purpose reuse. If you're adapting it for your own hardware, my [GPU Build Guide](https://github.com/DataDaneHQ/whisperx-transcription-pipeline/blob/main/04_Documents/GPU_Build_Guide.md) from the flagship transcription pipeline covers the WhisperX environment this repo assumes.
 
 ---
