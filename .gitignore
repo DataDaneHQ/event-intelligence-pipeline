@@ -199,7 +199,7 @@ cython_debug/
 #   that can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
 #   and can be added to the global gitignore or merged into this file. However, if you prefer, 
 #   you could uncomment the following to ignore the entire vscode folder
-# .vscode/
+.vscode/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
@@ -216,3 +216,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.Rproj.user
+
+# Secrets
+*.env
+
+# RStudio project files
+.Rproj.user/
+*.Rproj
+
+# Windows OS clutter
+Thumbs.db
+desktop.ini
+
+# Ignore .bat files
+start_claude.bat
+
+# Ignore Claude MD
+CLAUDE.md
+
+# Ignore Folders
+01_Documents/
+02_Scripts/__pycache__/
+Local/
+04_Logs/
+05_Summaries/
